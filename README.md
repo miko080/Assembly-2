@@ -146,4 +146,4 @@ Testing `ZF`, `CF`, `SF`, and `OF` in SASM made the difference between unsigned 
 ---
 
 ### AI Usage Note
-AI was used only to fix grammatical mistakes and format this `README.md` file cleanly.
+AI was used to fix grammatical mistakes and format this `README.md` file.
