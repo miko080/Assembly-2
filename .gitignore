@@ -1,0 +1,23 @@
+# Build and assembler artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.lst
+*.bin
+*.elf
+*.pdb
+*.ilk
+
+# SASM / IDE temporary files
+*.sasm
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local translated files (not part of GitHub submission)
+*_RU.pdf
+*_RU.md
